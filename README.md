@@ -69,4 +69,5 @@ QuizMaster/
 ## Author
 
 Devansh
+
 B.E AIML, BMSIT
